@@ -29,9 +29,6 @@ jobs:
 
             # Allow files from optifine
             allow_mods = ['OptiFine']
-      - name: Add shaders to the pack
-        working-directory: /tmp/shaders
-        run: zip -r -X /tmp/TBD-RP-INTRO-MUSIC.zip assets
       - name: Calculate SHA1
         run: |
           echo "PACK_SHA1=$(sha1sum /tmp/TBD-RP-INTRO-MUSIC.zip | cut --delimiter " " --fields 1)" >> "$GITHUB_ENV"
