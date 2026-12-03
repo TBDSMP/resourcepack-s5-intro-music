@@ -14,12 +14,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0 # A non-shallow repository clone is required
-      # PackSquash currently doesn't work with 26.3 shaders, so moving them out of the pack
-      # and merging them back in later. See https://github.com/ComunidadAylas/PackSquash/issues/397
-      - name: Move shaders out of the pack
-        run: |
-          mkdir -p /tmp/shaders/assets/minecraft
-          mv assets/minecraft/shaders /tmp/shaders/assets/minecraft/
       - name: Run PackSquash
         uses: ComunidadAylas/PackSquash-action@v4
         with:
