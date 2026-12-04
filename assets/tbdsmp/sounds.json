@@ -125,6 +125,13 @@
       }
     ]
   },
+  "intro.background_music.thefinals": {
+    "sounds": [
+      {
+        "name": "tbdsmp:intro_music/intro.background.music.thefinals"
+      }
+    ]
+  },
   "intro.background_music.theworldsgreatestgameshow": {
     "sounds": [
       {
