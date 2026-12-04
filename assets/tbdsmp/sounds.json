@@ -90,10 +90,10 @@
       }
     ]
   },
-  "intro.background_music.sautdeetoile": {
+  "intro.background_music.sautdetoile": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.sautdeetoile"
+        "name": "tbdsmp:intro_music/intro.background.music.sautdetoile"
       }
     ]
   },
