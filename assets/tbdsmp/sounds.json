@@ -2,140 +2,160 @@
   "intro.background_music.annihilator": {
     "sounds": [
       {
-          "name": "tbdsmp:intro_music/intro.background.music.annihilator"
+        "name": "tbdsmp:intro_music/intro.background.music.annihilator",
+        "stream": true
       }
     ]
   },
   "intro.background_music.eternalpetalsinthewind": {
     "sounds": [
-        {
-          "name": "tbdsmp:intro_music/intro.background.music.eternalpetalsinthewind"
-        }
+      {
+        "name": "tbdsmp:intro_music/intro.background.music.eternalpetalsinthewind",
+        "stream": true
+      }
     ]
   },
   "intro.background_music.floatingbits": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.floatingbits"
+        "name": "tbdsmp:intro_music/intro.background.music.floatingbits",
+        "stream": true
       }
     ]
   },
   "intro.background_music.galaxymasters": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.galaxymasters"
+        "name": "tbdsmp:intro_music/intro.background.music.galaxymasters",
+        "stream": true
       }
     ]
   },
   "intro.background_music.gameon": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.gameon"
+        "name": "tbdsmp:intro_music/intro.background.music.gameon",
+        "stream": true
       }
     ]
   },
   "intro.background_music.herewego": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.herewego"
+        "name": "tbdsmp:intro_music/intro.background.music.herewego",
+        "stream": true
       }
     ]
   },
   "intro.background_music.introducingatruecompetitor": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.introducingatruecompetitor"
+        "name": "tbdsmp:intro_music/intro.background.music.introducingatruecompetitor",
+        "stream": true
       }
     ]
   },
   "intro.background_music.leavetheworldbelow": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.leavetheworldbelow"
+        "name": "tbdsmp:intro_music/intro.background.music.leavetheworldbelow",
+        "stream": true
       }
     ]
   },
   "intro.background_music.letitbreathe": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.letitbreathe"
+        "name": "tbdsmp:intro_music/intro.background.music.letitbreathe",
+        "stream": true
       }
     ]
   },
   "intro.background_music.nowfortheaction": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.nowfortheaction"
+        "name": "tbdsmp:intro_music/intro.background.music.nowfortheaction",
+        "stream": true
       }
     ]
   },
   "intro.background_music.protocolunity": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.protocolunity"
+        "name": "tbdsmp:intro_music/intro.background.music.protocolunity",
+        "stream": true
       }
     ]
   },
   "intro.background_music.punchingout": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.punchingout"
+        "name": "tbdsmp:intro_music/intro.background.music.punchingout",
+        "stream": true
       }
     ]
   },
   "intro.background_music.resurrector": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.resurrector"
+        "name": "tbdsmp:intro_music/intro.background.music.resurrector",
+        "stream": true
       }
     ]
   },
   "intro.background_music.sautdetoile": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.sautdetoile"
+        "name": "tbdsmp:intro_music/intro.background.music.sautdetoile",
+        "stream": true
       }
     ]
   },
   "intro.background_music.starplayer": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.starplayer"
+        "name": "tbdsmp:intro_music/intro.background.music.starplayer",
+        "stream": true
       }
     ]
   },
   "intro.background_music.supersport": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.supersport"
+        "name": "tbdsmp:intro_music/intro.background.music.supersport",
+        "stream": true
       }
     ]
   },
   "intro.background_music.thebigleague": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.thebigleague"
+        "name": "tbdsmp:intro_music/intro.background.music.thebigleague",
+        "stream": true
       }
     ]
   },
   "intro.background_music.thedivide": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.thedivide"
+        "name": "tbdsmp:intro_music/intro.background.music.thedivide",
+        "stream": true
       }
     ]
   },
   "intro.background_music.thefinals": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.thefinals"
+        "name": "tbdsmp:intro_music/intro.background.music.thefinals",
+        "stream": true
       }
     ]
   },
   "intro.background_music.theworldsgreatestgameshow": {
     "sounds": [
       {
-        "name": "tbdsmp:intro_music/intro.background.music.theworldsgreatestgameshow"
+        "name": "tbdsmp:intro_music/intro.background.music.theworldsgreatestgameshow",
+        "stream": true
       }
     ]
   }
